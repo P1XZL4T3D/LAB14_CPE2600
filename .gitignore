@@ -1,0 +1,16 @@
+# Object files
+*.o
+
+# Executables
+client
+server
+
+# Logs
+*.log
+
+# Temporary files
+*~
+*.swp
+
+# VS Code
+.vscode/
